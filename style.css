@@ -1,0 +1,39 @@
+body {
+    background-color: black;
+    color: white;
+    background-image: radial-gradient(rgba(70, 70, 70, 0.714), rgba(0, 0, 0, 0.928)), url("./img/1.png");
+    background-position: center;
+    background-attachment: fixed;
+    font-family: "Montserrat", sans-serif;
+}
+
+main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    gap: 20px;
+}
+
+main a{
+    color: white;
+    border: 2px solid white;
+    border-radius: 5px;
+    padding: 10px 20px;
+    text-decoration: none;
+    font-size: 1.5em;
+    background-color: rgb(32, 32, 32);
+}
+
+.title{
+    font-size: 3em;
+    font-weight: 300;
+    text-align: center;
+}
+
+a:hover{
+    background-color: white;
+    color: black;
+    transition: 0.3s;
+}
